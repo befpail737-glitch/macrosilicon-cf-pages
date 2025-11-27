@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Screen Display & Splicing Processor Solution - MacoSilicon Distributor</title>
+    <meta name="description" content="Solution for multi-screen displays and video wall splicing using MacroSilicon video bridge and display processing ICs.">
+    <meta name="keywords" content="MacSilicon, solution, multi-screen, video wall, display splicing, processor, MS9xxx, MS18xx">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Multi-Screen Display & Splicing Processor Solution",
+      "description": "Reference design for multi-screen displays and video walls using MacroSilicon ICs.",
+      "author": {
+        "@type": "Organization",
+        "name": "LiTong Group"
+      },
+      "datePublished": "2024-11-27"
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="/">MacroSilicon Distributor</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products/">Products</a></li>
+                    <li><a href="/solutions/" class="active">Solutions</a></li>
+                    <li><a href="/support/">Support</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb">
+                <a href="/">Home</a> > <a href="/solutions/">Solutions</a> > Multi-Screen Display & Splicing Solution
+            </div>
+
+            <h1>Multi-Screen Display & Splicing Processor Solution</h1>
+
+            <p class="lead">This solution outlines the design of a system capable of driving multiple displays to create a large, seamless video wall or multi-screen setup. It leverages MacroSilicon's video bridge ICs (e.g., MS9xxx series for conversion) and display processing ICs (e.g., MS18xx series for scaling/timing) to manage and process video signals effectively.</p>
+
+            <h2>Solution Block Diagram</h2>
+            <p><img src="/images/solution-multiscreen-block-diagram-placeholder.png" alt="MacroSilicon Multi-Screen Display Solution Block Diagram" style="width: 100%; max-width: 600px; margin: 1rem auto; display: block;"> <!-- Placeholder image path --></p>
+            <p class="meta">Figure: High-level block diagram of the multi-screen display system.</p>
+
+            <h2>Core Advantages</h2>
+            <ul>
+                <li><strong>Flexible Layouts:</strong> Ability to configure various screen arrangements (e.g., 2x2, 3x3, 2x4).</li>
+                <li><strong>Seamless Display:</strong> Proper scaling and timing ensure content appears continuous across panels.</li>
+                <li><strong>High Resolution:</strong> Support for high input and output resolutions.</li>
+                <li><strong>Scalability:</strong> Architecture can be adapted for different numbers of displays.</li>
+                <li><strong>Cost-Effective:</strong> Utilizes standard MacroSilicon ICs for optimized BOM.</li>
+            </ul>
+
+            <h2>Recommended BOM (Conceptual)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Component</th>
+                        <th scope="col">Part Number (Example)</th>
+                        <th scope="col">Manufacturer</th>
+                        <th scope="col">Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Main Video Processor</th>
+                        <td>Custom SoC or FPGA</td>
+                        <td>Vendor Specific</td>
+                        <td>Handles overall system control, scaling logic, and image processing for splicing.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Video Bridge ICs (Input/Output)</th>
+                        <td><a href="/products/ms9288.html">MS9288</a>, MS9xxx series</td>
+                        <td>MacroSilicon</td>
+                        <td>For converting input/output signals to standard formats if needed (e.g., HDMI to internal format, or VGA output).</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Display Processing ICs</th>
+                        <td>MS18xx series (e.g., for TCON/Scaler functions)</td>
+                        <td>MacroSilicon</td>
+                        <td>For scaling images to individual panel resolution and generating timing signals.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Memory</th>
+                        <td>DDR3/LPDDR4 (High Bandwidth)</td>
+                        <td>Third Party</td>
+                        <td>Essential for buffering high-resolution video frames.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Power Management</th>
+                        <td>PMIC (e.g., Vendor Specific)</td>
+                        <td>Third Party</td>
+                        <td>Manages power distribution for the complex system.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Interface Controllers</th>
+                        <td>LVDS, eDP, HDMI TX/RX Controllers</td>
+                        <td>Third Party</td>
+                        <td>For connecting to display panels and external video sources.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><em>Note: This is a conceptual BOM. A real multi-screen splicing processor is a complex system often built around a powerful SoC or FPGA. The specific MacroSilicon ICs used would depend on the exact requirements (e.g., number of inputs/outputs, panel types).</em></p>
+
+            <h2>Applications</h2>
+            <ul>
+                <li>Digital Signage Video Walls</li>
+                <li>Control Room Displays</li>
+                <li>Corporate Conference Rooms</li>
+                <li>Entertainment Venues</li>
+            </ul>
+
+            <!-- CTA Section -->
+            <div class="final-cta text-center">
+                <h3>Design Your Custom Video Wall</h3>
+                <a href="/contact.html" class="btn btn-primary">Contact Our Experts</a>
+                <a href="/products/" class="btn btn-accent">Explore ICs</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 LiTong Group. All rights reserved. Distributor of MacroSilicon products.</p>
+            <p>Global Headquarters: Hong Kong | Email: info@macrosilicon.elec-distributor.com</p>
+            <p>WhatsApp: +86 15013702378 | WeChat: +86 18612518271</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Placeholder Image: Multi-Screen Display Solution Block Diagram
+# Input Source -> Video Processor (w/ MS9xxx/MS18xx) -> Multiple Displays
+# This file represents a visual block diagram for the multi-screen display solution.
+# It shows the video input source, a central processing unit (conceptually using MacroSilicon ICs),
+# and multiple display outputs forming a video wall or extended desktop.

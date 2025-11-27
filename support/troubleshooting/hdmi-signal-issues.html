@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troubleshooting: HDMI Signal Issues - Support - MacoSilicon Distributor</title>
+    <meta name="description" content="Troubleshooting guide for common HDMI signal issues with MacroSilicon video processing and conversion chips.">
+    <meta name="keywords" content="MacSilicon, troubleshooting, HDMI, signal issues, no sync, resolution, EDID">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Troubleshooting: HDMI Signal Issues",
+      "description": "Guide to diagnose and fix common HDMI signal problems.",
+      "author": {
+        "@type": "Organization",
+        "name": "LiTong Group FAE Team"
+      },
+      "datePublished": "2024-11-27"
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="/">MacroSilicon Distributor</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products/">Products</a></li>
+                    <li><a href="/solutions/">Solutions</a></li>
+                    <li><a href="/support/" class="active">Support</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb">
+                <a href="/">Home</a> > <a href="/support/">Support</a> > Troubleshooting: HDMI Signal Issues
+            </div>
+
+            <h1>Troubleshooting: HDMI Signal Issues</h1>
+
+            <p class="meta">Author: LiTong FAE Team | Published: Nov 27, 2024</p>
+
+            <p class="lead">This guide addresses common problems related to HDMI signal transmission and reception in systems using MacroSilicon video processing, capture, or conversion ICs (e.g., MS2109, MS2130, MS9288). Issues can manifest as "No Signal," incorrect resolution, no audio, or unstable video.</p>
+
+            <h2>Potential Causes & Solutions</h2>
+
+            <h3>1. Physical Connection & Cables</h3>
+            <ul>
+                <li><strong>Loose Connections:</strong> Ensure all HDMI connectors (source, IC board, sink/display) are firmly plugged in.</li>
+                <li><strong>Cable Quality:</strong> Use high-quality, certified HDMI cables appropriate for the required resolution and length. A poor-quality or damaged cable can cause signal integrity problems.</li>
+                <li><li>Cable Length:</strong> HDMI signal degrades over long distances. Use active cables or signal repeaters for runs exceeding ~5-10m.</li>
+            </ul>
+
+            <h3>2. Source Device Output</h3>
+            <ul>
+                <li><strong>Source Configuration:</strong> Verify the source device (e.g., camera, PC, game console) is set to output a resolution and format supported by the MacroSilicon IC and the receiving end.</li>
+                <li><strong>Source Power:</strong> Ensure the HDMI source device is powered on and actively outputting a video signal.</li>
+                <li><strong>Hot-Plug Detection:</strong> Some systems might require the source to be connected *before* the MacroSilicon device is powered on, or vice-versa. Try different power-on sequences.</li>
+            </ul>
+
+            <h3>3. MacroSilicon IC Configuration (Design Level)</h3>
+            <ul>
+                <li><strong>Firmware/Software:</strong> For devices with programmable aspects, ensure the IC is flashed with the correct firmware that supports the required input/output formats and HDCP (if applicable).</li>
+                <li><strong>EDID Management:</strong> The IC or the system it's in might need to properly emulate or manage the Extended Display Identification Data (EDID) to negotiate the best resolution with the source. Incorrect EDID can lead to "No Signal" or suboptimal modes.</li>
+                <li><strong>Power Supply Stability:</strong> Ensure the IC's power supply pins have clean, stable voltage with adequate decoupling capacitors as per the datasheet recommendations. Power noise can corrupt the signal.</li>
+                <li><strong>PCB Layout:</strong> For custom designs, high-speed HDMI traces require specific layout rules (impedance control, length matching, shielding) to prevent signal degradation.</li>
+            </ul>
+
+            <h3>4. Sink/Display Device Input</h3>
+            <ul>
+                <li><strong>Display Input Selection:</strong> Ensure the receiving display is set to the correct HDMI input port.</li>
+                <li><strong>Display Capabilities:</strong> Confirm the display supports the resolution and refresh rate being output by the source/MacroSilicon IC.</li>
+                <li><strong>Display Power:</strong> Ensure the display is powered on.</li>
+            </ul>
+
+            <h3>5. Resolution & Timing Mismatch</h3>
+            <ul>
+                <li><strong>Max Resolution:</strong> Confirm the MacroSilicon IC and the entire signal path (cables, sink) support the resolution being transmitted (e.g., 4K@30Hz for MS2130).</li>
+                <li><strong>Refresh Rate:</strong> High refresh rates (e.g., 4K@60Hz) require higher bandwidth (HDMI 2.0 vs 1.4). Ensure compatibility along the chain.</li>
+                <li><strong>Video Format:</strong> Ensure YUV/RGB color space and bit depth settings are compatible between source, IC, and sink.</li>
+            </ul>
+
+            <h3>6. HDCP (High-bandwidth Digital Content Protection)</h3>
+            <ul>
+                <li><strong>HDCP Compatibility:</strong> If the source video content is HDCP-protected (e.g., some streaming services, Blu-ray), all devices in the chain (source, MacroSilicon IC if applicable, sink) must support the same HDCP version (1.x, 2.x, 2.2, 2.3). Otherwise, the signal might be blocked.</li>
+            </ul>
+
+            <h2>Quick Checks</h2>
+            <ol>
+                <li>Verify all connections are secure.</li>
+                <li>Try a different HDMI cable.</li>
+                <li>Test with a different, known-good source and/or sink device.</li>
+                <li>Check source and sink settings (resolution, input selection).</li>
+                <li>Look for any error messages or status indicators on the source, sink, or the board containing the MacroSilicon IC.</li>
+            </ol>
+
+            <h2>Still Having Issues?</h2>
+            <p>If standard checks don't resolve the issue, the problem might be related to specific hardware implementation details or firmware. Please <a href="/contact.html">contact our FAE team</a> with details about your specific MacroSilicon IC(s) used, the source and sink devices, the exact symptom ("No Signal", "Incorrect Resolution", "No Audio", etc.), and your hardware design (if applicable).</p>
+
+            <!-- CTA Section -->
+            <div class="final-cta text-center">
+                <h3>Need Design-Level Support?</h3>
+                <a href="/contact.html" class="btn btn-primary">Contact FAE</a>
+                <a href="/support/" class="btn btn-accent">Browse More Support</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 LiTong Group. All rights reserved. Distributor of MacroSilicon products.</p>
+            <p>Global Headquarters: Hong Kong | Email: info@macrosilicon.elec-distributor.com</p>
+            <p>WhatsApp: +86 15013702378 | WeChat: +86 18612518271</p>
+        </div>
+    </footer>
+</body>
+</html>

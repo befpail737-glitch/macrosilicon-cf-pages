@@ -1,0 +1,5 @@
+# Placeholder Image: Gaming Capture Solution Block Diagram
+# Source Device -> MS2130 -> USB 3.0 -> PC
+# This file represents a visual block diagram for the gaming capture solution.
+# It shows the HDMI source (e.g., gaming PC/console), the MS2130 chip performing the capture,
+# and the USB 3.0 output connection to the host PC for streaming/recording.

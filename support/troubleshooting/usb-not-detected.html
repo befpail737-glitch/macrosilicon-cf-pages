@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troubleshooting: USB Capture Device Not Detected - Support - MacoSilicon Distributor</title>
+    <meta name="description" content="Troubleshooting guide for when a MacroSilicon-based USB video capture device is not detected by the host computer.">
+    <meta name="keywords" content="MacSilicon, troubleshooting, USB capture, device not detected, driver, connection">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Troubleshooting: USB Capture Device Not Detected",
+      "description": "Guide to diagnose and fix issues where a USB capture device is not recognized.",
+      "author": {
+        "@type": "Organization",
+        "name": "LiTong Group FAE Team"
+      },
+      "datePublished": "2024-11-27"
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="/">MacroSilicon Distributor</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/products/">Products</a></li>
+                    <li><a href="/solutions/">Solutions</a></li>
+                    <li><a href="/support/" class="active">Support</a></li>
+                    <li><a href="/news/">News</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Breadcrumb -->
+            <div class="breadcrumb">
+                <a href="/">Home</a> > <a href="/support/">Support</a> > Troubleshooting: USB Capture Device Not Detected
+            </div>
+
+            <h1>Troubleshooting: USB Capture Device Not Detected</h1>
+
+            <p class="meta">Author: LiTong FAE Team | Published: Nov 27, 2024</p>
+
+            <p class="lead">If your USB video capture device based on a MacroSilicon chip (e.g., MS2109, MS2130, MS2131) is not being recognized by your computer, follow this systematic guide to identify and resolve the issue.</p>
+
+            <h2>Potential Causes & Solutions</h2>
+
+            <h3>1. Physical Connection Issues</h3>
+            <ul>
+                <li><strong>Loose Connection:</strong> Ensure the USB cable is firmly plugged into both the capture device and the computer's USB port.</li>
+                <li><strong>Defective Cable:</strong> Try a different, high-quality USB cable. A damaged or low-power cable can prevent detection.</li>
+                <li><strong>Underpowered Hub:</strong> If connected via a USB hub, try connecting directly to a computer port. If using a powered hub, ensure it is powered on.</li>
+            </ul>
+
+            <h3>2. USB Port or Power Issues</h3>
+            <ul>
+                <li><strong>Different USB Port:</strong> Try connecting the device to a different USB port on your computer.</li>
+                <li><strong>Insufficient Power:</strong> High-bandwidth devices (especially USB 3.0 capture devices like those using MS2130/MS2131) may require more power than a standard USB 2.0 port can provide. Use a USB 3.0 port or a powered USB hub. Ensure the source device (e.g., camera) connected to the input of the capture device is also powered correctly.</li>
+                <li><strong>BIOS/UEFI Settings:</strong> Check if USB ports are enabled in your computer's BIOS/UEFI settings.</li>
+            </ul>
+
+            <h3>3. Driver Issues</h3>
+            <ul>
+                <li><strong>UVC Compliance:</strong> MacroSilicon chips are typically UVC compliant. Your OS (Windows, macOS, Linux) should automatically install generic UVC drivers. If not, check for any error messages in the Device Manager (Windows) or system logs.</li>
+                <li><strong>Generic UVC Driver:</strong> On Windows, if the device appears as an "Unknown Device" or under "Other Devices," right-click it, select "Update Driver," and choose "Browse my computer for drivers." Point it to the generic UVC driver or search automatically. On Linux/macOS, ensure UVC support is enabled in the kernel/system.</li>
+                <li><strong>Vendor Drivers:</strong> Rarely, a specific vendor driver might be required (e.g., from the camera/accessory manufacturer). Check the documentation provided with your capture device.</li>
+            </ul>
+
+            <h3>4. Software Compatibility</h3>
+            <ul>
+                <li><strong>Application Settings:</strong> Ensure your video capture software (OBS, XSplit, AMCap, etc.) is closed before plugging in the device, then re-opened. Check the software's device list to see if it appears.</li>
+                <li><strong>Software Conflicts:</strong> Close other applications that might be accessing video input devices.</li>
+                <li><strong>OS Updates:</strong> Ensure your operating system is up-to-date, as older versions might have compatibility issues.</li>
+            </ul>
+
+            <h3>5. Hardware Issues</h3>
+            <ul>
+                <li><strong>Device Fault:</strong> If all the above steps fail, the capture device itself might be faulty. Test it on another computer if possible.</li>
+                <li><strong>Source Device:</strong> Ensure the input source (e.g., camera) is powered on and sending a valid video signal to the capture device.</li>
+            </ul>
+
+            <h2>Quick Checks</h2>
+            <ol>
+                <li>Unplug and replug the USB cable (try different ports).</li>
+                <li>Check the Device Manager (Windows) for any devices with warning icons.</li>
+                <li>Try the capture device on a different computer.</li>
+                <li>Verify the input source is active.</li>
+            </ol>
+
+            <h2>Still Having Issues?</h2>
+            <p>If you have followed all the steps and the device remains undetected, the issue might be hardware-specific or require deeper investigation. Please <a href="/contact.html">contact our FAE team</a> with details about your device model, computer OS, cable used, and the exact error messages (if any) observed.</p>
+
+            <!-- CTA Section -->
+            <div class="final-cta text-center">
+                <h3>Need Direct Assistance?</h3>
+                <a href="/contact.html" class="btn btn-primary">Contact FAE</a>
+                <a href="/support/" class="btn btn-accent">Browse More Support</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 LiTong Group. All rights reserved. Distributor of MacroSilicon products.</p>
+            <p>Global Headquarters: Hong Kong | Email: info@macrosilicon.elec-distributor.com</p>
+            <p>WhatsApp: +86 15013702378 | WeChat: +86 18612518271</p>
+        </div>
+    </footer>
+</body>
+</html>

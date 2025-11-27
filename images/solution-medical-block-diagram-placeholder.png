@@ -1,0 +1,5 @@
+# Placeholder Image: Medical Endoscope Solution Block Diagram
+# Endoscope (CVBS) -> MS1858 -> HDMI -> Display
+# This file represents a visual block diagram for the medical endoscope upgrade solution.
+# It shows the analog video output from the endoscope (CVBS), the MS1858 chip converting it,
+# and the HDMI output going to a modern digital display.

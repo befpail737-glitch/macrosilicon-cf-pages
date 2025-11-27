@@ -1,0 +1,5 @@
+# Placeholder Image: Portable Display/Projector Solution Block Diagram
+# Source Device -> MS9288 -> VGA -> Projector + Audio Output
+# This file represents a visual block diagram for the portable display conversion solution.
+# It shows the HDMI input from a source device (e.g., laptop), the MS9288 chip converting the signal,
+# and the VGA and stereo audio outputs connecting to a projector or display.

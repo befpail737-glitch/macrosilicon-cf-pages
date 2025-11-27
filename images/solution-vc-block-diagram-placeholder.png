@@ -1,0 +1,5 @@
+# Placeholder Image: Video Conferencing Camera Solution Block Diagram
+# Camera -> MS2109 -> USB 2.0 -> PC
+# This file represents a visual block diagram for the video conferencing solution.
+# It shows the camera input, the MS2109 chip performing the capture,
+# and the USB 2.0 output connection to the host PC running conferencing software.
