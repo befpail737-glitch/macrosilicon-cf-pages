@@ -6,11 +6,15 @@
     <title><!-- Page Title --></title>
     <meta name="description" content="<!-- Page Description -->">
     <meta name="keywords" content="MacSilicon, distributor, video chip, MS2109, MS2130, HDMI, USB">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
     <!-- Favicon can be added here if needed -->
     <script src="/js/breadcrumb.js"></script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header>
         <div class="container">
             <div class="logo">
@@ -30,7 +34,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <div class="container">
             <!-- Breadcrumb -->
             <div class="breadcrumb"></div>
@@ -45,6 +49,35 @@
             <p>WhatsApp: +86 15013702378 | WeChat: +86 18612518271</p>
         </div>
     </footer>
+
+    <script>
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Add animation to elements when they come into view
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('slide-up');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
     <!-- Scripts can be added here if needed -->
     <!-- <script src="/js/script.js"></script> -->
 </body>

@@ -6,6 +6,9 @@
     <title>Solutions - MacoSilicon Distributor</title>
     <meta name="description" content="Explore MacroSilicon-based solutions for live streaming, video conferencing, medical imaging, and more.">
     <meta name="keywords" content="MacSilicon, solution, live streaming, video conferencing, medical imaging, automotive display">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
     <script type="application/ld+json">
     {
@@ -17,6 +20,7 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header>
         <div class="container">
             <div class="logo">
@@ -36,53 +40,89 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <div class="container">
-            <h1>Our Solutions</h1>
-            <p class="lead">We provide reference designs and application notes based on MacroSilicon chips for common use cases.</p>
+            <div class="breadcrumb"></div>
 
-            <div class="listing-grid">
-                <div class="listing-card">
-                    <h3>High-Definition Gaming Live Streaming Capture Solution</h3>
-                    <p>Based on the MS2130 chip for 4K capture.</p>
-                    <p><strong>Core Components:</strong> MS2130, USB 3.0 Controller</p>
-                    <p><strong>Features:</strong> Low latency, high compatibility.</p>
-                    <a href="/solutions/gaming-capture.html">Learn More</a>
+            <section class="section">
+                <div class="container text-center">
+                    <h1>Our Solutions</h1>
+                    <p class="lead">We provide reference designs and application notes based on MacroSilicon chips for common use cases.</p>
                 </div>
+            </section>
 
-                <div class="listing-card">
-                    <h3>Low-Cost USB Video Conferencing Camera Solution</h3>
-                    <p>Based on the MS2109 chip for 1080p@60Hz capture.</p>
-                    <p><strong>Core Components:</strong> MS2109, USB 2.0 Controller</p>
-                    <p><strong>Features:</strong> UVC compliant, easy integration.</p>
-                    <a href="#">Learn More</a>
+            <section class="section">
+                <div class="container">
+                    <div class="feature-grid feature-grid-3">
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Gaming controller icon">
+                                <i aria-hidden="true">🎮</i>
+                            </div>
+                            <h3>High-Definition Gaming Live Streaming Capture Solution</h3>
+                            <p>Based on the MS2130 chip for 4K capture.</p>
+                            <p><strong>Core Components:</strong> MS2130, USB 3.0 Controller</p>
+                            <p><strong>Features:</strong> Low latency, high compatibility.</p>
+                            <a href="/solutions/gaming-capture.html">Learn More</a>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Video camera icon">
+                                <i aria-hidden="true">📹</i>
+                            </div>
+                            <h3>Low-Cost USB Video Conferencing Camera Solution</h3>
+                            <p>Based on the MS2109 chip for 1080p@60Hz capture.</p>
+                            <p><strong>Core Components:</strong> MS2109, USB 2.0 Controller</p>
+                            <p><strong>Features:</strong> UVC compliant, easy integration.</p>
+                            <a href="#">Learn More</a>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Hospital icon">
+                                <i aria-hidden="true">🏥</i>
+                            </div>
+                            <h3>Old Medical Equipment Digital Upgrade Solution</h3>
+                            <p>Converts analog video (CVBS) to USB using MS1858.</p>
+                            <p><strong>Core Components:</strong> MS1858 (CVBS to HDMI), Additional USB encoder</p>
+                            <p><strong>Features:</strong> Preserves image quality during digitization.</p>
+                            <a href="#">Learn More</a>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Television icon">
+                                <i aria-hidden="true">📺</i>
+                            </div>
+                            <h3>Multi-Screen Display & Splicing Processor Solution</h3>
+                            <p>Utilizes MS9xxx and MS18xx series.</p>
+                            <p><strong>Core Components:</strong> MS9288 (HDMI to VGA), MS18xx Scalers</p>
+                            <p><strong>Features:</strong> Flexible layout, high refresh rates.</p>
+                            <a href="#">Learn More</a>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Projector icon">
+                                <i aria-hidden="true">...</i>
+                            </div>
+                            <h3>Portable Display/Projector Conversion Solution</h3>
+                            <p>Converts HDMI to VGA/Audio using MS9288.</p>
+                            <p><strong>Core Components:</strong> MS9288</p>
+                            <p><strong>Features:</strong> Integrated audio, compact design.</p>
+                            <a href="#">Learn More</a>
+                        </div>
+                    </div>
                 </div>
+            </section>
 
-                <div class="listing-card">
-                    <h3>Old Medical Equipment Digital Upgrade Solution</h3>
-                    <p>Converts analog video (CVBS) to USB using MS1858.</p>
-                    <p><strong>Core Components:</strong> MS1858 (CVBS to HDMI), Additional USB encoder</p>
-                    <p><strong>Features:</strong> Preserves image quality during digitization.</p>
-                    <a href="#">Learn More</a>
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="container">
+                    <h2>Need a Custom Solution?</h2>
+                    <p>Our engineering team can help you develop a tailored solution for your specific application needs.</p>
+                    <div class="hero-buttons">
+                        <a href="/contact.html" class="btn btn-primary btn-lg">Contact Engineering Team</a>
+                        <a href="/support/" class="btn btn-outline btn-lg">Download Reference Designs</a>
+                    </div>
                 </div>
-
-                <div class="listing-card">
-                    <h3>Multi-Screen Display & Splicing Processor Solution</h3>
-                    <p>Utilizes MS9xxx and MS18xx series.</p>
-                    <p><strong>Core Components:</strong> MS9288 (HDMI to VGA), MS18xx Scalers</p>
-                    <p><strong>Features:</strong> Flexible layout, high refresh rates.</p>
-                    <a href="#">Learn More</a>
-                </div>
-
-                <div class="listing-card">
-                    <h3>Portable Display/Projector Conversion Solution</h3>
-                    <p>Converts HDMI to VGA/Audio using MS9288.</p>
-                    <p><strong>Core Components:</strong> MS9288</p>
-                    <p><strong>Features:</strong> Integrated audio, compact design.</p>
-                    <a href="#">Learn More</a>
-                </div>
-            </div>
-
+            </section>
         </div>
     </main>
 
@@ -93,5 +133,17 @@
             <p>WhatsApp: +86 15013702378 | WeChat: +86 18612518271</p>
         </div>
     </footer>
+
+    <script>
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
 </body>
 </html>

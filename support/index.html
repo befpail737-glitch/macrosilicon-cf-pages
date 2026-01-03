@@ -6,6 +6,9 @@
     <title>Support - MacoSilicon Distributor</title>
     <meta name="description" content="Get technical support, reference designs, selection guides, and troubleshooting help for MacroSilicon chips.">
     <meta name="keywords" content="MacSilicon, support, reference design, selection guide, troubleshooting, SDK, FAE">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
     <script type="application/ld+json">
     {
@@ -17,6 +20,7 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header>
         <div class="container">
             <div class="logo">
@@ -36,61 +40,96 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <div class="container">
-            <h1>Technical Support Resources</h1>
-            <p class="lead">We are committed to providing comprehensive technical support to ensure your project's success. Find selection guides, reference designs, troubleshooting tips, and more here.</p>
+            <div class="breadcrumb"></div>
 
-            <div class="listing-grid">
-                <div class="listing-card">
-                    <h3>Selection Guides</h3>
-                    <p>Helpful articles to choose the right MacroSilicon chip for your application.</p>
-                    <ul>
-                        <li><a href="/support/selection-guide-usb-capture.html">How to Choose: MS2109 vs MS2130 for Streaming</a></li>
-                        <li><a href="#">Choosing the Right Video Bridge IC</a></li>
-                    </ul>
+            <section class="section">
+                <div class="container text-center">
+                    <h1>Technical Support Resources</h1>
+                    <p class="lead">We are committed to providing comprehensive technical support to ensure your project's success. Find selection guides, reference designs, troubleshooting tips, and more here.</p>
                 </div>
+            </section>
 
-                <div class="listing-card">
-                    <h3>Reference Designs</h3>
-                    <p>Schematics, PCB layouts, and Bill of Materials (BOM) for common applications.</p>
-                    <ul>
-                        <li><a href="/support/reference-designs.html">Download General Reference Designs</a></li>
-                        <li><a href="/solutions/gaming-capture.html#ref-design">Gaming Capture Reference Design</a></li>
-                    </ul>
+            <section class="section">
+                <div class="container">
+                    <div class="feature-grid feature-grid-3">
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Books icon">
+                                <i aria-hidden="true">📚</i>
+                            </div>
+                            <h3>Selection Guides</h3>
+                            <p>Helpful articles to choose the right MacroSilicon chip for your application.</p>
+                            <ul>
+                                <li><a href="/support/selection-guide-usb-capture.html">How to Choose: MS2109 vs MS2130 for Streaming</a></li>
+                                <li><a href="#">Choosing the Right Video Bridge IC</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Clipboard icon">
+                                <i aria-hidden="true">📋</i>
+                            </div>
+                            <h3>Reference Designs</h3>
+                            <p>Schematics, PCB layouts, and Bill of Materials (BOM) for common applications.</p>
+                            <ul>
+                                <li><a href="/support/reference-designs.html">Download General Reference Designs</a></li>
+                                <li><a href="/solutions/gaming-capture.html#ref-design">Gaming Capture Reference Design</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Tools icon">
+                                <i aria-hidden="true">🔧</i>
+                            </div>
+                            <h3>Troubleshooting</h3>
+                            <p>Common issues and solutions for your MacroSilicon-based designs.</p>
+                            <ul>
+                                <li><a href="#">USB Capture Device Not Detected</a></li>
+                                <li><a href="#">HDMI Signal Issues</a></li>
+                                <li><a href="#">Audio Sync Problems</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Computer icon">
+                                <i aria-hidden="true">💻</i>
+                            </div>
+                            <h3>SDK & Documentation</h3>
+                            <p>Software Development Kits and technical documentation.</p>
+                            <ul>
+                                <li><a href="#">UVC Driver Information</a></li>
+                                <li><a href="#">Firmware Updates</a></li>
+                                <li><a href="#">Application Notes</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="card slide-up">
+                            <div class="card-icon" aria-label="Question mark icon">
+                                <i aria-hidden="true">❓</i>
+                            </div>
+                            <h3>FAQ</h3>
+                            <p>Frequently asked questions about our products and services.</p>
+                            <ul>
+                                <li><a href="/products/ms2130.html#faq">Product Specific FAQ</a></li>
+                                <li><a href="/contact.html#faq">General FAQ</a></li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
+            </section>
 
-                <div class="listing-card">
-                    <h3>Troubleshooting</h3>
-                    <p>Common issues and solutions for your MacroSilicon-based designs.</p>
-                    <ul>
-                        <li><a href="#">USB Capture Device Not Detected</a></li>
-                        <li><a href="#">HDMI Signal Issues</a></li>
-                        <li><a href="#">Audio Sync Problems</a></li>
-                    </ul>
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="container">
+                    <h2>Can't Find What You're Looking For?</h2>
+                    <p>Our technical support team is ready to assist with your specific questions and challenges.</p>
+                    <div class="hero-buttons">
+                        <a href="/contact.html" class="btn btn-primary btn-lg">Contact Support</a>
+                        <a href="/products/" class="btn btn-outline btn-lg">Explore Products</a>
+                    </div>
                 </div>
-
-                <div class="listing-card">
-                    <h3>SDK & Documentation</h3>
-                    <p>Software Development Kits and technical documentation.</p>
-                    <ul>
-                        <li><a href="#">UVC Driver Information</a></li>
-                        <li><a href="#">Firmware Updates</a></li>
-                        <li><a href="#">Application Notes</a></li>
-                    </ul>
-                </div>
-
-                <div class="listing-card">
-                    <h3>FAQ</h3>
-                    <p>Frequently asked questions about our products and services.</p>
-                    <ul>
-                        <li><a href="/products/ms2130.html#faq">Product Specific FAQ</a></li>
-                        <li><a href="/contact.html#faq">General FAQ</a></li>
-                    </ul>
-                </div>
-
-            </div>
-
+            </section>
         </div>
     </main>
 
@@ -101,5 +140,17 @@
             <p>WhatsApp: +86 15013702378 | WeChat: +86 18612518271</p>
         </div>
     </footer>
+
+    <script>
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
 </body>
 </html>

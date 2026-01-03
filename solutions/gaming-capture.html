@@ -6,6 +6,9 @@
     <title>Gaming Live Streaming Capture Solution (4K) - MacoSilicon Distributor</title>
     <meta name="description" content="Reference design and technical details for a 4K gaming capture card solution using the MacroSilicon MS2130 chip. Learn about design challenges, optimizations, and implementation.">
     <meta name="keywords" content="MacSilicon, solution, live streaming, gaming, MS2130, 4K capture, reference design, UVC, streaming hardware">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
     <script type="application/ld+json">
     {
@@ -23,6 +26,7 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header>
         <div class="container">
             <div class="logo">
@@ -42,117 +46,159 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <div class="container">
-            <!-- Breadcrumb -->
             <div class="breadcrumb">
                 <a href="/">Home</a> > <a href="/solutions/">Solutions</a> > Gaming Live Streaming Capture Solution (4K)
             </div>
 
-            <h1>Gaming Live Streaming Capture Solution (4K)</h1>
+            <section class="section-sm">
+                <div class="container">
+                    <h1>Gaming Live Streaming Capture Solution (4K)</h1>
 
-            <p class="lead">This solution demonstrates how to build a high-performance 4K@30Hz live streaming capture device using the MacroSilicon MS2130 chip. It's designed for gamers and content creators seeking reliable, high-definition capture capabilities. This guide delves into the technical details of the hardware design, software considerations, and key optimization strategies.</p>
+                    <p class="lead">This solution demonstrates how to build a high-performance 4K@30Hz live streaming capture device using the MacroSilicon MS2130 chip. It's designed for gamers and content creators seeking reliable, high-definition capture capabilities. This guide delves into the technical details of the hardware design, software considerations, and key optimization strategies.</p>
+                </div>
+            </section>
 
-            <h2>Solution Block Diagram & Core Components</h2>
-            <p><img src="/images/solution-block-diagram-placeholder.png" alt="MacroSilicon MS2130 Gaming Capture Solution Block Diagram" style="width: 100%; max-width: 600px; margin: 1rem auto; display: block;"> <!-- Placeholder image path --></p>
-            <p class="meta">Figure: High-level block diagram of the capture solution.</p>
+            <section class="section-sm">
+                <div class="container">
+                    <div class="card">
+                        <h2>Solution Block Diagram & Core Components</h2>
+                        <p><img src="/images/solution-block-diagram-placeholder.png" alt="MacroSilicon MS2130 Gaming Capture Solution Block Diagram" style="width: 100%; max-width: 600px; margin: 1rem auto; display: block;"> <!-- Placeholder image path --></p>
+                        <p class="meta">Figure: High-level block diagram of the capture solution.</p>
 
-            <p>The core of this solution is the MS2130, which interfaces directly with the HDMI source (e.g., a gaming PC or console) and handles the conversion to a USB 3.0 UVC-compliant stream. The surrounding components include:</p>
-            <ul>
-                <li><strong>USB 3.0 Controller:</strong> Manages the high-speed data transfer between the MS2130 and the host PC. This can often be integrated into the main PCB's chipset (e.g., on a motherboard) or be a discrete PHY if designing a standalone capture card/adapter.</li>
-                <li><strong>Memory (SDRAM):</strong> Buffering is essential for handling high-resolution video streams. The MS2130 typically requires external SDRAM for frame buffering and processing.</li>
-                <li><strong>Power Management Unit (PMU):</strong> Regulates and supplies stable power (often 3.3V and 1.2V) to the MS2130 and other components. Proper power delivery is critical for stable operation.</li>
-                <li><strong>Passive Components:</strong> Resistors, capacitors, and inductors for power filtering, signal integrity, and basic circuit functions.</li>
-            </ul>
+                        <p>The core of this solution is the MS2130, which interfaces directly with the HDMI source (e.g., a gaming PC or console) and handles the conversion to a USB 3.0 UVC-compliant stream. The surrounding components include:</p>
+                        <ul>
+                            <li><strong>USB 3.0 Controller:</strong> Manages the high-speed data transfer between the MS2130 and the host PC. This can often be integrated into the main PCB's chipset (e.g., on a motherboard) or be a discrete PHY if designing a standalone capture card/adapter.</li>
+                            <li><strong>Memory (SDRAM):</strong> Buffering is essential for handling high-resolution video streams. The MS2130 typically requires external SDRAM for frame buffering and processing.</li>
+                            <li><strong>Power Management Unit (PMU):</strong> Regulates and supplies stable power (often 3.3V and 1.2V) to the MS2130 and other components. Proper power delivery is critical for stable operation.</li>
+                            <li><strong>Passive Components:</strong> Resistors, capacitors, and inductors for power filtering, signal integrity, and basic circuit functions.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
 
-            <h2>Core Advantages</h2>
-            <ul>
-                <li><strong>High Resolution:</strong> Supports up to 4K@30Hz capture, meeting the demands of modern gaming.</li>
-                <li><strong>Low Latency:</strong> The MS2130 provides excellent real-time capture performance, crucial for interactive streaming.</li>
-                <li><strong>UVC Compliance:</strong> Ensures easy plug-and-play integration with standard streaming software (OBS, XSplit, etc.) without requiring proprietary drivers.</li>
-                <li><strong>Compact BOM:</strong> Minimizes the number of external components required, reducing system complexity and cost.</li>
-                <li><strong>Robust Design:</strong> Proven in the market, offering reliable performance for continuous use.</li>
-            </ul>
+            <section class="section-sm">
+                <div class="container">
+                    <div class="card">
+                        <h2>Core Advantages</h2>
+                        <ul>
+                            <li><strong>High Resolution:</strong> Supports up to 4K@30Hz capture, meeting the demands of modern gaming.</li>
+                            <li><strong>Low Latency:</strong> The MS2130 provides excellent real-time capture performance, crucial for interactive streaming.</li>
+                            <li><strong>UVC Compliance:</strong> Ensures easy plug-and-play integration with standard streaming software (OBS, XSplit, etc.) without requiring proprietary drivers.</li>
+                            <li><strong>Compact BOM:</strong> Minimizes the number of external components required, reducing system complexity and cost.</li>
+                            <li><strong>Robust Design:</strong> Proven in the market, offering reliable performance for continuous use.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
 
-            <h2>Design Considerations & Optimization</h2>
-            <p>Building a successful 4K capture device involves more than just connecting the MS2130. Key considerations include:</p>
-            <ul>
-                <li><strong>PCB Layout:</strong> High-speed USB 3.0 and HDMI traces require careful PCB layout with controlled impedance, proper grounding, and shielding to prevent interference and maintain signal integrity.</li>
-                <li><strong>Power Supply:</strong> Clean, well-regulated power is essential. Power noise can manifest as artifacts in the captured video. Adequate decoupling capacitors near the MS2130 are required.</li>
-                <li><strong>Thermal Management:</strong> Under sustained load, the MS2130 can generate heat. Proper thermal design, including potential heatsinks or thermal vias, ensures stable performance and longevity.</li>
-                <li><strong>UVC Configuration:</strong> The MS2130's UVC descriptors define the video formats it supports (e.g., MJPEG vs. uncompressed YUV). Optimizing these descriptors can balance bandwidth usage against host CPU load.</li>
-                <li><strong>Host Software:</strong> While the MS2130 is UVC compliant, the performance and features can also depend on the streaming software's efficiency in handling the UVC stream.</li>
-            </ul>
+            <section class="section-sm">
+                <div class="container">
+                    <div class="card">
+                        <h2>Design Considerations & Optimization</h2>
+                        <p>Building a successful 4K capture device involves more than just connecting the MS2130. Key considerations include:</p>
+                        <ul>
+                            <li><strong>PCB Layout:</strong> High-speed USB 3.0 and HDMI traces require careful PCB layout with controlled impedance, proper grounding, and shielding to prevent interference and maintain signal integrity.</li>
+                            <li><strong>Power Supply:</strong> Clean, well-regulated power is essential. Power noise can manifest as artifacts in the captured video. Adequate decoupling capacitors near the MS2130 are required.</li>
+                            <li><strong>Thermal Management:</strong> Under sustained load, the MS2130 can generate heat. Proper thermal design, including potential heatsinks or thermal vias, ensures stable performance and longevity.</li>
+                            <li><strong>UVC Configuration:</strong> The MS2130's UVC descriptors define the video formats it supports (e.g., MJPEG vs. uncompressed YUV). Optimizing these descriptors can balance bandwidth usage against host CPU load.</li>
+                            <li><strong>Host Software:</strong> While the MS2130 is UVC compliant, the performance and features can also depend on the streaming software's efficiency in handling the UVC stream.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
 
-            <h2>Recommended BOM (Conceptual)</h2>
-            <table>
-                <thead>
-                    <tr>
-                        <th scope="col">Component</th>
-                        <th scope="col">Part Number (Example)</th>
-                        <th scope="col">Manufacturer</th>
-                        <th scope="col">Notes</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Main Capture IC</th>
-                        <td><a href="/products/ms2130.html">MS2130</a></td>
-                        <td>MacroSilicon</td>
-                        <td>4K HDMI to USB 3.0 UVC</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Memory</th>
-                        <td>DDR3/LPDDR2 (e.g., 512MB - 1GB)</td>
-                        <td>Third Party (e.g., Samsung, Micron)</td>
-                        <td>For video buffering</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">HDMI Input Receptacle</th>
-                        <td>Standard Type A HDMI Receptacle</td>
-                        <td>Generic</td>
-                        <td>To connect to source device</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">USB 3.0 Output Receptacle</th>
-                        <td>Standard Type A or Micro B Receptacle</td>
-                        <td>Generic</td>
-                        <td>To connect to host PC</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Power Management IC</th>
-                        <td>LDO or PMIC (e.g., from TI, Analog Devices)</td>
-                        <td>Third Party</td>
-                        <td>For 3.3V and 1.2V supply</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Passive Components</th>
-                        <td>Resistors, Capacitors, Inductors</td>
-                        <td>Generic</td>
-                        <td>For filtering, decoupling, etc.</td>
-                    </tr>
-                </tbody>
-            </table>
-            <p><em>Note: The above BOM list is a conceptual example. Actual selection depends on specific design requirements, cost targets, and availability.</em></p>
+            <section class="section-sm">
+                <div class="container">
+                    <div class="card">
+                        <h2>Recommended BOM (Conceptual)</h2>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Component</th>
+                                    <th scope="col">Part Number (Example)</th>
+                                    <th scope="col">Manufacturer</th>
+                                    <th scope="col">Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Main Capture IC</th>
+                                    <td><a href="/products/ms2130.html">MS2130</a></td>
+                                    <td>MacroSilicon</td>
+                                    <td>4K HDMI to USB 3.0 UVC</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Memory</th>
+                                    <td>DDR3/LPDDR2 (e.g., 512MB - 1GB)</td>
+                                    <td>Third Party (e.g., Samsung, Micron)</td>
+                                    <td>For video buffering</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">HDMI Input Receptacle</th>
+                                    <td>Standard Type A HDMI Receptacle</td>
+                                    <td>Generic</td>
+                                    <td>To connect to source device</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">USB 3.0 Output Receptacle</th>
+                                    <td>Standard Type A or Micro B Receptacle</td>
+                                    <td>Generic</td>
+                                    <td>To connect to host PC</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Power Management IC</th>
+                                    <td>LDO or PMIC (e.g., from TI, Analog Devices)</td>
+                                    <td>Third Party</td>
+                                    <td>For 3.3V and 1.2V supply</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Passive Components</th>
+                                    <td>Resistors, Capacitors, Inductors</td>
+                                    <td>Generic</td>
+                                    <td>For filtering, decoupling, etc.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="mt-2"><em>Note: The above BOM list is a conceptual example. Actual selection depends on specific design requirements, cost targets, and availability.</em></p>
+                    </div>
+                </div>
+            </section>
 
-            <h2>Applications</h2>
-            <ul>
-                <li>High-end gaming capture cards</li>
-                <li>Professional streaming hardware</li>
-                <li>Recording devices for 4K content</li>
-                <li>Integration into streaming PCs or AIO solutions</li>
-            </ul>
+            <section class="section-sm">
+                <div class="container">
+                    <div class="card">
+                        <h2>Applications</h2>
+                        <ul>
+                            <li>High-end gaming capture cards</li>
+                            <li>Professional streaming hardware</li>
+                            <li>Recording devices for 4K content</li>
+                            <li>Integration into streaming PCs or AIO solutions</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
 
-            <h2>Integration & Support</h2>
-            <p>Integrating the MS2130 into a complex system requires careful attention to hardware design and potentially custom firmware development for specific features or optimization. LiTong Group offers comprehensive support, including reference designs, technical documentation, and direct FAE assistance, to help you successfully bring your 4K capture product to market.</p>
+            <section class="section-sm">
+                <div class="container">
+                    <div class="card">
+                        <h2>Integration & Support</h2>
+                        <p>Integrating the MS2130 into a complex system requires careful attention to hardware design and potentially custom firmware development for specific features or optimization. LiTong Group offers comprehensive support, including reference designs, technical documentation, and direct FAE assistance, to help you successfully bring your 4K capture product to market.</p>
+                    </div>
+                </div>
+            </section>
 
             <!-- CTA Section -->
-            <div class="final-cta text-center">
-                <h3>Interested in this Solution?</h3>
-                <a href="/contact.html" class="btn btn-primary">Contact Us for Details</a>
-                <a href="/support/reference-designs.html" class="btn btn-accent">Download Reference Design</a>
-            </div>
-
+            <section class="cta-section">
+                <div class="container">
+                    <h3>Interested in this Solution?</h3>
+                    <div class="hero-buttons">
+                        <a href="/contact.html" class="btn btn-primary">Contact Us for Details</a>
+                        <a href="/support/reference-designs.html" class="btn btn-accent">Download Reference Design</a>
+                    </div>
+                </div>
+            </section>
         </div>
     </main>
 
@@ -163,5 +209,17 @@
             <p>WhatsApp: +86 15013702378 | WeChat: +86 18612518271</p>
         </div>
     </footer>
+
+    <script>
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
 </body>
 </html>
